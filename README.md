@@ -6,11 +6,6 @@ Academic project (Jan 2022). A high-power oscillating circuit that lights a fluo
 I led the technical design and the assembly of the **high-voltage oscillating SMPS** that drives the coil,
 including the **PCB layout** and the **safety validation**.
 
-<p align="center">
-  <img src="https://nourabid.netlify.app/images/tesla1.png" width="48%" alt="Tesla coil">
-  
-</p>
-
 ## Results
 
 - A fluorescent lamp lit wirelessly near the coil
