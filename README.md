@@ -8,7 +8,7 @@ including the **PCB layout** and the **safety validation**.
 
 <p align="center">
   <img src="https://nourabid.netlify.app/images/tesla1.png" width="48%" alt="Tesla coil">
-  <img src="https://nourabid.netlify.app/images/tesla2.jpg" width="48%" alt="Tesla coil in operation">
+  
 </p>
 
 ## Results
